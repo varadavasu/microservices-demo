@@ -33,7 +33,7 @@ pipeline {
         } 
         stage('sonarqube analysis') {
             steps {
-                scripts {
+                script {
                     withSonarQubeEnv('sonarqube-server') {
                       sh 'mvn sonar:sonar'
                     }
