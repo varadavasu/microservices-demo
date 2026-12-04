@@ -30,6 +30,15 @@ pipeline {
             steps {
                 sh "mvn test"
             }
-        }      
+        } 
+        stage('sonarqube analysis') {
+            steps {
+                scripts {
+                    withSonarQubeEnv(credentialsId: 'jenkins-sonarqube-token') {
+                      sh 'mvn sonar:sonar'
+                    }
+                }
+            }
+        }
     }
 }
