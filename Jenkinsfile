@@ -23,9 +23,14 @@ pipeline {
         }
         stage('Build application') {
             step {
-                sh 'mvn clean package'
+                sh "mvn clean package"
             }
-        }      
+        }
+        stage('Test application') {
+            step {
+                sh "mvn test"
+            }
+        }
         stage('Build Docker Image') {
             steps {
                 sh 'docker build -t $IMAGE_NAME:$BUILD_NUMBER .'
