@@ -5,7 +5,6 @@ pipeline {
         maven 'Maven3'
     }
     environment {
-        IMAGE_NAME = "your-dockerhub-username/microservices-demo"
         APP_NAME   = "register-app-pipeline"
         RELEASE    = "1.0.0"
         DOCKER_USER = "varadavasu"
