@@ -6,8 +6,42 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class OrderController {
 
-    @GetMapping("/orders")
-    public String getOrders() {
-        return "Order Service Running";
+    @GetMapping(value = "/orders", produces = "text/html")
+    public String home() {
+        return """
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Order Service</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    background-color: #fff8f0;
+                    text-align: center;
+                    padding-top: 100px;
+                }
+                .card {
+                    background: white;
+                    width: 500px;
+                    margin: auto;
+                    padding: 30px;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+                }
+                h1 { color: #FF6600; }
+                h2 { color: green; }
+            </style>
+        </head>
+        <body>
+            <div class="card">
+                <h1>Order Service</h1>
+                <h2>✅ Running Successfully</h2>
+                <p>Microservice: Order Management</p>
+                <p>Technology: Spring Boot</p>
+                <p>CI/CD: Jenkins + Docker + Kubernetes + Argo CD</p>
+            </div>
+        </body>
+        </html>
+        """;
     }
 }
