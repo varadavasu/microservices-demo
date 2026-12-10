@@ -1,13 +1,12 @@
-package com.example.user.controller;
+package com.example.user;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@RestController
-public class UserController {
+@SpringBootApplication
+public class UserServiceApplication {
 
-    @GetMapping("/users")
-    public String getUsers() {
-        return "User Service Running";
+    public static void main(String[] args) {
+        SpringApplication.run(UserServiceApplication.class, args);
     }
 }
