@@ -10,80 +10,80 @@ public class ProductController {
     public String products() {
 
         return """
-                <!DOCTYPE html>
-                <html>
-                <head>
-                    <title>Product Catalog</title>
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Product Service</title>
+            <style>
+                body {
+                    font-family: Arial;
+                    background-color: #f5f5f5;
+                    padding: 30px;
+                }
 
-                    <style>
-                        body{
-                            font-family: Arial, sans-serif;
-                            background:#f5f6fa;
-                            padding:30px;
-                        }
+                .card {
+                    background: white;
+                    padding: 20px;
+                    max-width: 800px;
+                    margin: auto;
+                    border-radius: 10px;
+                    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+                }
 
-                        .header{
-                            text-align:center;
-                            color:#2e7d32;
-                        }
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
 
-                        .container{
-                            display:flex;
-                            justify-content:center;
-                            gap:20px;
-                            flex-wrap:wrap;
-                            margin-top:30px;
-                        }
+                th, td {
+                    padding: 12px;
+                    border-bottom: 1px solid #ddd;
+                    text-align: left;
+                }
 
-                        .card{
-                            background:white;
-                            width:250px;
-                            padding:20px;
-                            border-radius:10px;
-                            box-shadow:0 2px 10px rgba(0,0,0,0.2);
-                            text-align:center;
-                        }
+                th {
+                    background: #28a745;
+                    color: white;
+                }
+            </style>
+        </head>
 
-                        .price{
-                            color:#28a745;
-                            font-size:22px;
-                            font-weight:bold;
-                        }
+        <body>
 
-                        button{
-                            background:#28a745;
-                            color:white;
-                            border:none;
-                            padding:10px 15px;
-                            border-radius:5px;
-                            cursor:pointer;
-                        }
-                    </style>
+            <div class="card">
+                <h1>Product Catalog Service</h1>
 
-                </head>
-                <body>
+                <table>
+                    <tr>
+                        <th>ID</th>
+                        <th>Product</th>
+                        <th>Price</th>
+                    </tr>
 
-                    <div class="header">
-                        <h1>Product Catalog Service</h1>
-                        <h3>E-Commerce Microservice</h3>
-                    </div>
+                    <tr>
+                        <td>1</td>
+                        <td>Laptop</td>
+                        <td>₹55,000</td>
+                    </tr>
 
-                    <div class="container">
+                    <tr>
+                        <td>2</td>
+                        <td>Monitor</td>
+                        <td>₹12,000</td>
+                    </tr>
 
-                        <div class="card">
-                            <h2>Laptop</h2>
-                            <p>Intel i7 | 16GB RAM</p>
-                            <p class="price">₹55,000</p>
-                            <button>Add To Cart</button>
-                        </div>
+                    <tr>
+                        <td>3</td>
+                        <td>Keyboard</td>
+                        <td>₹2,000</td>
+                    </tr>
 
-                        <div class="card">
-                            <h2>Monitor</h2>
-                            <p>27 Inch Full HD</p>
-                            <p class="price">₹12,000</p>
-                            <button>Add To Cart</button>
-                        </div>
+                </table>
 
-                        <div class="card">
-                            <h2>Keyboard</h2>
-                            <p>Mechanical
+            </div>
+
+        </body>
+        </html>
+        """;
+    }
+}
