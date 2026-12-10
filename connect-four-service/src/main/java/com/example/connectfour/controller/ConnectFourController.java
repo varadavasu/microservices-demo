@@ -1,20 +1,12 @@
-package com.example.connectfour.controller;
+package com.example.connectfour;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@RestController
-public class ConnectFourController {
+@SpringBootApplication
+public class ConnectFourApplication {
 
-    @GetMapping("/connectfour")
-    public String home() {
-        return "<html>"
-                + "<head><title>Connect Four</title></head>"
-                + "<body style='font-family:Arial;text-align:center;'>"
-                + "<h1>Connect Four Service</h1>"
-                + "<h2>GameZone Microservice</h2>"
-                + "<p>Connect Four is running successfully!</p>"
-                + "</body>"
-                + "</html>";
+    public static void main(String[] args) {
+        SpringApplication.run(ConnectFourApplication.class, args);
     }
 }
