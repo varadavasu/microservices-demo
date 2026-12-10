@@ -14,7 +14,7 @@
 
     <groupId>com.example</groupId>
 
-    <artifactId>tic-tac-toe-service</artifactId>
+    <artifactId>connect-four-service</artifactId>
 
     <version>1.0.0</version>
 
