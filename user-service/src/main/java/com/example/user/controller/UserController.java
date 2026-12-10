@@ -1,47 +1,46 @@
-package com.example.user.controller;
+@GetMappin**value = "/users", produces = "tex**html")
+public**tring users() {
+    return """
+**  <html>
+    <head>
+   **style>
+    body{**nt-family:Arial;background:#f5**fa;padding**0px;}
+**  .card{background:white;padding:****;border-radius:10px;max-width:**0px;margin:auto;}
+   **able{width:100%%;border-collapse:**llapse;}
+    th**d**adding:12**;border-bottom:1px solid #ddd;}
+ ** th{background:#0078d7;color:whit**}
+    </style>
+    </head>
+    <b**y>
+    <div class='card'>
+       **h1>👤 User Management Service</h1**        <h3>Registered Customers<**3>
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RestController;
+        <table>
+            <**>
+                <th>ID</th>
+   **           <th>Name</th>
+        **      <th>Email</th>
+            **  <th>Status</th>
+            </t**
+            <tr>
+               **td>101</td>
+                <td>J**n Smith</td>
+                <td>**hn@example.com</td>
+             ** <td>Active</td>
+            </tr**            <tr>
+                **d>102</td>
+                <td>Em** Watson</td>
+                <td>**ma@example.com</td>
+             ** <td>Active</td**            </tr>
+            <tr**                <td>103</td>
+    **          <td**obert Lee</td>
+               **td>robert@example.com</td>
+**              <td>Premium</td>
+  **        </**>
+        </table>
 
-@RestController
-public class UserController {
-
-    @GetMapping(value = "/users", produces = "text/html")
-    public String home() {
-        return """
-        <!DOCTYPE html>
-        <html>
-        <head>
-            <title>User Service</title>
-            <style>
-                body {
-                    font-family: Arial, sans-serif;
-                    background-color: #f0f8ff;
-                    text-align: center;
-                    padding-top: 100px;
-                }
-                .card {
-                    background: white;
-                    width: 500px;
-                    margin: auto;
-                    padding: 30px;
-                    border-radius: 10px;
-                    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-                }
-                h1 { color: #0078D7; }
-                h2 { color: green; }
-            </style>
-        </head>
-        <body>
-            <div class="card">
-                <h1>User Service</h1>
-                <h2>✅ Running Successfully</h2>
-                <p>Microservice: User Management</p>
-                <p>Technology: Spring Boot</p>
-                <p>CI/CD: Jenkins + Docker + Kubernetes + Argo CD</p>
-            </div>
-        </body>
-        </html>
-        """;
-    }
+    </div>
+**  </body>
+    </html>
+    ""**
 }
