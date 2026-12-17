@@ -28,7 +28,7 @@ pipeline {
         }
         stage('Build application') {
             steps {
-                dir('tic-tac-toe-service') {
+                dir('TicTacToe-service') {
                   sh "mvn clean package"
                 }
             }
